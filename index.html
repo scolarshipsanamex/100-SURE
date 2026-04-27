@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SURE ODDS | Professional Sports Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: white; scroll-behavior: smooth; }
+        .gold-gradient { background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%); }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+        .hidden-section { display: none; }
+    </style>
+</head>
+<body>
+
+    <nav class="glass sticky top-0 z-50 px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-yellow-500 tracking-tighter">SURE ODDS</h1>
+        <div class="space-x-6 hidden md:block">
+            <a href="#pricing" class="hover:text-yellow-500 transition text-sm font-medium">Pricing</a>
+            <a href="#feedback" class="hover:text-yellow-500 transition text-sm font-medium">Success Gallery</a>
+        </div>
+        <button onclick="showSection('login-page')" class="bg-yellow-500 text-black px-5 py-2 rounded-lg font-bold text-sm hover:brightness-110">Client Login</button>
+    </nav>
+
+    <div id="landing-page">
+        <header class="py-20 px-6 text-center">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-6">Expert Analysis for <span class="text-yellow-500">Winning Plays.</span></h2>
+            <p class="max-w-2xl mx-auto text-gray-400 text-lg mb-10">Stop guessing. Join the elite network of players using professional data-driven predictions to secure consistent returns.</p>
+            <a href="#pricing" class="gold-gradient text-black px-10 py-4 rounded-full font-bold text-lg shadow-lg hover:scale-105 transition transform">Get Started Today</a>
+        </header>
+
+        <section id="pricing" class="max-w-5xl mx-auto py-20 px-6">
+            <h3 class="text-3xl font-bold text-center mb-12">Select Your Access Tier</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass p-10 rounded-3xl hover:border-yellow-500 transition group">
+                    <h4 class="text-xl font-bold mb-2">Partial Pay</h4>
+                    <p class="text-4xl font-bold text-yellow-500 mb-2">Ksh. 1,000</p>
+                    <p class="text-gray-500 text-sm mb-8">Plus Ksh. 1,500 after a successful win</p>
+                    <ul class="space-y-4 mb-10 text-gray-300">
+                        <li>? Daily 2+ Odds Analysis</li>
+                        <li>? Secure WhatsApp Access</li>
+                        <li>? 24/7 Dedicated Support</li>
+                    </ul>
+                    <a href="#payment" class="block text-center border border-yellow-500 text-yellow-500 py-4 rounded-xl font-bold group-hover:bg-yellow-500 group-hover:text-black transition">Secure This Plan</a>
+                </div>
+
+                <div class="glass p-10 rounded-3xl border-2 border-yellow-500 relative">
+                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-500 text-black px-4 py-1 rounded-full text-xs font-bold uppercase">Most Popular</span>
+                    <h4 class="text-xl font-bold mb-2">Full VIP Access</h4>
+                    <p class="text-4xl font-bold text-yellow-500 mb-2">Ksh. 2,000</p>
+                    <p class="text-gray-500 text-sm mb-8">One-time payment. No post-win fees.</p>
+                    <ul class="space-y-4 mb-10 text-gray-300">
+                        <li>? Premium VIP Daily Odds</li>
+                        <li>? Correct Score Insights</li>
+                        <li>? No Hidden Commissions</li>
+                    </ul>
+                    <a href="#payment" class="block text-center gold-gradient text-black py-4 rounded-xl font-bold shadow-xl hover:brightness-110 transition">Secure This Plan</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="payment" class="max-w-2xl mx-auto px-6 py-20 text-center">
+            <div class="bg-gray-900 border border-gray-800 p-10 rounded-3xl">
+                <h3 class="text-2xl font-bold mb-4">Complete Payment</h3>
+                <p class="text-gray-400 mb-8">Send your subscription fee via M-PESA to the official treasurer number below:</p>
+                <div class="text-4xl font-mono text-yellow-500 font-bold tracking-widest bg-black py-6 rounded-2xl mb-8">0113108341</div>
+                
+                <a href="https://wa.me/254113108341?text=I%20have%20paid%20my%20SURE%20ODDS%20subscription.%20Find%20attached%20screenshot." 
+                   class="inline-flex items-center bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-10 rounded-full transition shadow-lg">
+                    Submit Payment Screenshot
+                </a>
+            </div>
+        </section>
+
+        <section id="feedback" class="py-20 bg-gray-950">
+            <h3 class="text-3xl font-bold text-center mb-4">Community Success</h3>
+            <p class="text-center text-gray-500 mb-12">Verified winners from our VIP group</p>
+            
+            <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass p-6 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-black font-bold mr-3">J</div>
+                        <div>
+                            <p class="font-bold text-sm">John K.</p>
+                            <p class="text-green-500 text-xs">Verified Win ?</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm italic">"The analysis is top-notch. Paid the 1k and finished the balance after a big win yesterday. Legit service!"</p>
+                </div>
+                <div class="glass p-6 rounded-2xl border-l-4 border-green-500">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold mr-3">M</div>
+                        <div>
+                            <p class="font-bold text-sm">Mercy W.</p>
+                            <p class="text-green-500 text-xs">Verified Win ?</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm italic">"I was skeptical but the 2000 plan is worth every cent. No more losing streaks."</p>
+                </div>
+                <div class="glass p-6 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold mr-3">O</div>
+                        <div>
+                            <p class="font-bold text-sm">Otieno L.</p>
+                            <p class="text-green-500 text-xs">Verified Win ?</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm italic">"Third time winning this week. SURE ODDS is the real deal in Kenya right now."</p>
+                </div>
+            </div>
+            <p class="text-center mt-10 text-gray-600 text-sm italic">+ 47 other recent testimonials in the members area...</p>
+        </section>
+    </div>
+
+    <div id="login-page" class="hidden-section flex flex-col items-center justify-center min-h-[80vh]">
+        <div class="glass p-10 rounded-3xl w-full max-w-md">
+            <h2 class="text-2xl font-bold mb-2">Member Login</h2>
+            <p class="text-gray-400 text-sm mb-8">Access the VIP Predictions Area</p>
+            
+            <input type="text" placeholder="Registered Phone Number" class="w-full bg-black border border-gray-700 p-4 rounded-xl mb-6 text-white outline-none focus:border-yellow-500">
+            <button onclick="showSection('dashboard')" class="w-full gold-gradient text-black font-bold py-4 rounded-xl">Unlock Dashboard</button>
+            <button onclick="showSection('landing-page')" class="w-full text-gray-500 text-sm mt-4 hover:text-white">? Back to Home</button>
+        </div>
+    </div>
+
+    <div id="dashboard" class="hidden-section max-w-4xl mx-auto py-10 px-6">
+        <div class="flex justify-between items-center mb-10">
+            <h2 class="text-2xl font-bold">VIP Dashboard</h2>
+            <button onclick="showSection('landing-page')" class="text-red-500 font-bold">Logout</button>
+        </div>
+
+        <div class="glass p-8 rounded-3xl border-2 border-yellow-500 shadow-2xl shadow-yellow-500/10">
+            <div class="flex justify-between items-start mb-6">
+                <span class="bg-yellow-500 text-black text-xs font-bold px-3 py-1 rounded">ACTIVE SLIP</span>
+                <span class="text-gray-500 text-sm">Date: April 27, 2026</span>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="flex justify-between">
+                    <div>
+                        <p class="text-lg font-bold">Manchester City vs Arsenal</p>
+                        <p class="text-gray-500 text-sm">Market: Home Win</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-yellow-500 font-bold text-xl">1.95</p>
+                    </div>
+                </div>
+                <hr class="border-gray-800">
+                <div class="flex justify-between">
+                    <div>
+                        <p class="text-lg font-bold">Real Madrid vs Barcelona</p>
+                        <p class="text-gray-500 text-sm">Market: Over 2.5 Goals</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-yellow-500 font-bold text-xl">1.80</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-black/40 p-4 rounded-xl border border-gray-800 italic text-gray-400 text-sm">
+                <b>Analyst Note:</b> High probability slip. Stake responsibly.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showSection(id) {
+            document.getElementById('landing-page').classList.add('hidden-section');
+            document.getElementById('login-page').classList.add('hidden-section');
+            document.getElementById('dashboard').classList.add('hidden-section');
+            document.getElementById(id).classList.remove('hidden-section');
+            window.scrollTo(0,0);
+        }
+    </script>
+
+</body>
+</html>
